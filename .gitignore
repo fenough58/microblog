@@ -38,3 +38,10 @@ nosetests.xml
 venv
 app.db
 microblog.log*
+
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.keystore
